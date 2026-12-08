@@ -1,0 +1,1197 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.078
+ },
+ {
+  "word": "pot-bellied",
+  "start": 0.118,
+  "end": 0.584
+ },
+ {
+  "word": "pig",
+  "start": 0.624,
+  "end": 0.779
+ },
+ {
+  "word": "played",
+  "start": 0.819,
+  "end": 1.091
+ },
+ {
+  "word": "dead",
+  "start": 1.131,
+  "end": 1.325
+ },
+ {
+  "word": "in",
+  "start": 1.365,
+  "end": 1.482
+ },
+ {
+  "word": "the",
+  "start": 1.522,
+  "end": 1.677
+ },
+ {
+  "word": "road,",
+  "start": 1.717,
+  "end": 1.95
+ },
+ {
+  "word": "stopped",
+  "start": 1.99,
+  "end": 2.301
+ },
+ {
+  "word": "a",
+  "start": 2.341,
+  "end": 2.418
+ },
+ {
+  "word": "car,",
+  "start": 2.458,
+  "end": 2.653
+ },
+ {
+  "word": "and",
+  "start": 2.693,
+  "end": 2.848
+ },
+ {
+  "word": "saved",
+  "start": 2.888,
+  "end": 3.121
+ },
+ {
+  "word": "her",
+  "start": 3.161,
+  "end": 3.316
+ },
+ {
+  "word": "owner's",
+  "start": 3.356,
+  "end": 3.667
+ },
+ {
+  "word": "life.",
+  "start": 3.707,
+  "end": 3.94
+ },
+ {
+  "word": "In",
+  "start": 3.94,
+  "end": 4.058
+ },
+ {
+  "word": "August",
+  "start": 4.098,
+  "end": 4.372
+ },
+ {
+  "word": "nineteen",
+  "start": 4.412,
+  "end": 4.764
+ },
+ {
+  "word": "ninety-eight,",
+  "start": 4.804,
+  "end": 5.352
+ },
+ {
+  "word": "Jo",
+  "start": 5.392,
+  "end": 5.51
+ },
+ {
+  "word": "Ann",
+  "start": 5.55,
+  "end": 5.706
+ },
+ {
+  "word": "Altsman",
+  "start": 5.746,
+  "end": 6.06
+ },
+ {
+  "word": "was",
+  "start": 6.1,
+  "end": 6.256
+ },
+ {
+  "word": "alone",
+  "start": 6.296,
+  "end": 6.531
+ },
+ {
+  "word": "in",
+  "start": 6.571,
+  "end": 6.689
+ },
+ {
+  "word": "a",
+  "start": 6.729,
+  "end": 6.807
+ },
+ {
+  "word": "vacation",
+  "start": 6.847,
+  "end": 7.199
+ },
+ {
+  "word": "trailer",
+  "start": 7.239,
+  "end": 7.553
+ },
+ {
+  "word": "near",
+  "start": 7.593,
+  "end": 7.788
+ },
+ {
+  "word": "Lake",
+  "start": 7.828,
+  "end": 8.024
+ },
+ {
+  "word": "Erie.",
+  "start": 8.064,
+  "end": 8.299
+ },
+ {
+  "word": "Her",
+  "start": 8.299,
+  "end": 8.457
+ },
+ {
+  "word": "husband",
+  "start": 8.497,
+  "end": 8.813
+ },
+ {
+  "word": "Jack",
+  "start": 8.853,
+  "end": 9.05
+ },
+ {
+  "word": "was",
+  "start": 9.09,
+  "end": 9.248
+ },
+ {
+  "word": "out",
+  "start": 9.288,
+  "end": 9.445
+ },
+ {
+  "word": "fishing,",
+  "start": 9.485,
+  "end": 9.841
+ },
+ {
+  "word": "leaving",
+  "start": 9.881,
+  "end": 10.196
+ },
+ {
+  "word": "her",
+  "start": 10.236,
+  "end": 10.394
+ },
+ {
+  "word": "with",
+  "start": 10.434,
+  "end": 10.631
+ },
+ {
+  "word": "Bear",
+  "start": 10.671,
+  "end": 10.869
+ },
+ {
+  "word": "the",
+  "start": 10.909,
+  "end": 11.066
+ },
+ {
+  "word": "dog",
+  "start": 11.106,
+  "end": 11.264
+ },
+ {
+  "word": "and",
+  "start": 11.304,
+  "end": 11.462
+ },
+ {
+  "word": "Lulu",
+  "start": 11.502,
+  "end": 11.699
+ },
+ {
+  "word": "the",
+  "start": 11.739,
+  "end": 11.897
+ },
+ {
+  "word": "pig.",
+  "start": 11.937,
+  "end": 12.134
+ },
+ {
+  "word": "Lulu",
+  "start": 12.134,
+  "end": 12.314
+ },
+ {
+  "word": "was",
+  "start": 12.354,
+  "end": 12.498
+ },
+ {
+  "word": "only",
+  "start": 12.538,
+  "end": 12.717
+ },
+ {
+  "word": "meant",
+  "start": 12.757,
+  "end": 12.973
+ },
+ {
+  "word": "to",
+  "start": 13.013,
+  "end": 13.121
+ },
+ {
+  "word": "be",
+  "start": 13.161,
+  "end": 13.269
+ },
+ {
+  "word": "a",
+  "start": 13.309,
+  "end": 13.38
+ },
+ {
+  "word": "temporary",
+  "start": 13.42,
+  "end": 13.78
+ },
+ {
+  "word": "guest,",
+  "start": 13.82,
+  "end": 14.071
+ },
+ {
+  "word": "babysat",
+  "start": 14.111,
+  "end": 14.399
+ },
+ {
+  "word": "for",
+  "start": 14.439,
+  "end": 14.582
+ },
+ {
+  "word": "their",
+  "start": 14.622,
+  "end": 14.838
+ },
+ {
+  "word": "daughter.",
+  "start": 14.878,
+  "end": 15.237
+ },
+ {
+  "word": "She",
+  "start": 15.237,
+  "end": 15.465
+ },
+ {
+  "word": "stayed,",
+  "start": 15.505,
+  "end": 15.961
+ },
+ {
+  "word": "and",
+  "start": 16.001,
+  "end": 16.228
+ },
+ {
+  "word": "became",
+  "start": 16.268,
+  "end": 16.667
+ },
+ {
+  "word": "family.",
+  "start": 16.707,
+  "end": 17.162
+ },
+ {
+  "word": "Then",
+  "start": 17.162,
+  "end": 17.375
+ },
+ {
+  "word": "Jo",
+  "start": 17.415,
+  "end": 17.543
+ },
+ {
+  "word": "Ann",
+  "start": 17.583,
+  "end": 17.753
+ },
+ {
+  "word": "suffered",
+  "start": 17.793,
+  "end": 18.175
+ },
+ {
+  "word": "a",
+  "start": 18.215,
+  "end": 18.3
+ },
+ {
+  "word": "heart",
+  "start": 18.34,
+  "end": 18.595
+ },
+ {
+  "word": "attack,",
+  "start": 18.635,
+  "end": 18.975
+ },
+ {
+  "word": "collapsed,",
+  "start": 19.015,
+  "end": 19.483
+ },
+ {
+  "word": "and",
+  "start": 19.523,
+  "end": 19.693
+ },
+ {
+  "word": "could",
+  "start": 19.733,
+  "end": 19.988
+ },
+ {
+  "word": "not",
+  "start": 20.028,
+  "end": 20.198
+ },
+ {
+  "word": "reach",
+  "start": 20.238,
+  "end": 20.493
+ },
+ {
+  "word": "help.",
+  "start": 20.533,
+  "end": 20.789
+ },
+ {
+  "word": "She",
+  "start": 20.789,
+  "end": 20.927
+ },
+ {
+  "word": "threw",
+  "start": 20.967,
+  "end": 21.175
+ },
+ {
+  "word": "an",
+  "start": 21.215,
+  "end": 21.32
+ },
+ {
+  "word": "alarm",
+  "start": 21.36,
+  "end": 21.568
+ },
+ {
+  "word": "clock",
+  "start": 21.608,
+  "end": 21.816
+ },
+ {
+  "word": "out",
+  "start": 21.856,
+  "end": 21.995
+ },
+ {
+  "word": "of",
+  "start": 22.035,
+  "end": 22.139
+ },
+ {
+  "word": "the",
+  "start": 22.179,
+  "end": 22.318
+ },
+ {
+  "word": "window.",
+  "start": 22.358,
+  "end": 22.635
+ },
+ {
+  "word": "Bear",
+  "start": 22.635,
+  "end": 22.962
+ },
+ {
+  "word": "barked",
+  "start": 23.002,
+  "end": 23.46
+ },
+ {
+  "word": "and",
+  "start": 23.5,
+  "end": 23.762
+ },
+ {
+  "word": "barked.",
+  "start": 23.802,
+  "end": 24.325
+ },
+ {
+  "word": "Nobody",
+  "start": 24.325,
+  "end": 24.847
+ },
+ {
+  "word": "came.",
+  "start": 24.887,
+  "end": 25.334
+ },
+ {
+  "word": "Luckily,",
+  "start": 25.334,
+  "end": 25.738
+ },
+ {
+  "word": "Lulu",
+  "start": 25.778,
+  "end": 26.003
+ },
+ {
+  "word": "understood",
+  "start": 26.043,
+  "end": 26.537
+ },
+ {
+  "word": "something",
+  "start": 26.577,
+  "end": 27.026
+ },
+ {
+  "word": "was",
+  "start": 27.066,
+  "end": 27.245
+ },
+ {
+  "word": "wrong.",
+  "start": 27.285,
+  "end": 27.599
+ },
+ {
+  "word": "Unluckily,",
+  "start": 27.599,
+  "end": 28.055
+ },
+ {
+  "word": "she",
+  "start": 28.095,
+  "end": 28.26
+ },
+ {
+  "word": "weighed",
+  "start": 28.3,
+  "end": 28.632
+ },
+ {
+  "word": "about",
+  "start": 28.672,
+  "end": 28.92
+ },
+ {
+  "word": "one",
+  "start": 28.96,
+  "end": 29.126
+ },
+ {
+  "word": "hundred",
+  "start": 29.166,
+  "end": 29.497
+ },
+ {
+  "word": "and",
+  "start": 29.537,
+  "end": 29.702
+ },
+ {
+  "word": "fifty",
+  "start": 29.742,
+  "end": 29.991
+ },
+ {
+  "word": "pounds.",
+  "start": 30.031,
+  "end": 30.362
+ },
+ {
+  "word": "She",
+  "start": 30.362,
+  "end": 30.499
+ },
+ {
+  "word": "squeezed",
+  "start": 30.539,
+  "end": 30.847
+ },
+ {
+  "word": "through",
+  "start": 30.887,
+  "end": 31.161
+ },
+ {
+  "word": "the",
+  "start": 31.201,
+  "end": 31.338
+ },
+ {
+  "word": "little",
+  "start": 31.378,
+  "end": 31.618
+ },
+ {
+  "word": "dog",
+  "start": 31.658,
+  "end": 31.795
+ },
+ {
+  "word": "door,",
+  "start": 31.835,
+  "end": 32.04
+ },
+ {
+  "word": "scraping",
+  "start": 32.08,
+  "end": 32.389
+ },
+ {
+  "word": "her",
+  "start": 32.429,
+  "end": 32.566
+ },
+ {
+  "word": "belly,",
+  "start": 32.606,
+  "end": 32.845
+ },
+ {
+  "word": "and",
+  "start": 32.885,
+  "end": 33.022
+ },
+ {
+  "word": "pushed",
+  "start": 33.062,
+  "end": 33.302
+ },
+ {
+  "word": "open",
+  "start": 33.342,
+  "end": 33.513
+ },
+ {
+  "word": "the",
+  "start": 33.553,
+  "end": 33.69
+ },
+ {
+  "word": "gate.",
+  "start": 33.73,
+  "end": 33.936
+ },
+ {
+  "word": "Then",
+  "start": 33.936,
+  "end": 34.119
+ },
+ {
+  "word": "she",
+  "start": 34.159,
+  "end": 34.306
+ },
+ {
+  "word": "walked",
+  "start": 34.346,
+  "end": 34.602
+ },
+ {
+  "word": "into",
+  "start": 34.642,
+  "end": 34.825
+ },
+ {
+  "word": "the",
+  "start": 34.865,
+  "end": 35.012
+ },
+ {
+  "word": "road,",
+  "start": 35.052,
+  "end": 35.272
+ },
+ {
+  "word": "lay",
+  "start": 35.312,
+  "end": 35.458
+ },
+ {
+  "word": "down",
+  "start": 35.498,
+  "end": 35.682
+ },
+ {
+  "word": "before",
+  "start": 35.722,
+  "end": 35.978
+ },
+ {
+  "word": "traffic,",
+  "start": 36.018,
+  "end": 36.348
+ },
+ {
+  "word": "and",
+  "start": 36.388,
+  "end": 36.534
+ },
+ {
+  "word": "played",
+  "start": 36.574,
+  "end": 36.831
+ },
+ {
+  "word": "dead.",
+  "start": 36.871,
+  "end": 37.091
+ },
+ {
+  "word": "Cars",
+  "start": 37.091,
+  "end": 37.347
+ },
+ {
+  "word": "swerved",
+  "start": 37.387,
+  "end": 37.797
+ },
+ {
+  "word": "around",
+  "start": 37.837,
+  "end": 38.196
+ },
+ {
+  "word": "her.",
+  "start": 38.236,
+  "end": 38.493
+ },
+ {
+  "word": "Again",
+  "start": 38.493,
+  "end": 38.749
+ },
+ {
+  "word": "and",
+  "start": 38.789,
+  "end": 38.96
+ },
+ {
+  "word": "again,",
+  "start": 39.0,
+  "end": 39.299
+ },
+ {
+  "word": "she",
+  "start": 39.339,
+  "end": 39.51
+ },
+ {
+  "word": "checked",
+  "start": 39.55,
+  "end": 39.892
+ },
+ {
+  "word": "on",
+  "start": 39.932,
+  "end": 40.06
+ },
+ {
+  "word": "Jo",
+  "start": 40.1,
+  "end": 40.228
+ },
+ {
+  "word": "Ann,",
+  "start": 40.268,
+  "end": 40.482
+ },
+ {
+  "word": "then",
+  "start": 40.522,
+  "end": 40.736
+ },
+ {
+  "word": "returned.",
+  "start": 40.776,
+  "end": 41.203
+ },
+ {
+  "word": "It",
+  "start": 41.203,
+  "end": 41.323
+ },
+ {
+  "word": "was",
+  "start": 41.363,
+  "end": 41.523
+ },
+ {
+  "word": "like",
+  "start": 41.563,
+  "end": 41.763
+ },
+ {
+  "word": "a",
+  "start": 41.803,
+  "end": 41.883
+ },
+ {
+  "word": "furry",
+  "start": 41.923,
+  "end": 42.164
+ },
+ {
+  "word": "traffic",
+  "start": 42.204,
+  "end": 42.524
+ },
+ {
+  "word": "cone",
+  "start": 42.564,
+  "end": 42.764
+ },
+ {
+  "word": "with",
+  "start": 42.804,
+  "end": 43.004
+ },
+ {
+  "word": "a",
+  "start": 43.044,
+  "end": 43.124
+ },
+ {
+  "word": "plan,",
+  "start": 43.164,
+  "end": 43.405
+ },
+ {
+  "word": "refusing",
+  "start": 43.445,
+  "end": 43.805
+ },
+ {
+  "word": "to",
+  "start": 43.845,
+  "end": 43.965
+ },
+ {
+  "word": "move",
+  "start": 44.005,
+  "end": 44.205
+ },
+ {
+  "word": "until",
+  "start": 44.245,
+  "end": 44.485
+ },
+ {
+  "word": "somebody",
+  "start": 44.525,
+  "end": 44.886
+ },
+ {
+  "word": "listened.",
+  "start": 44.926,
+  "end": 45.326
+ },
+ {
+  "word": "After",
+  "start": 45.326,
+  "end": 45.568
+ },
+ {
+  "word": "about",
+  "start": 45.608,
+  "end": 45.849
+ },
+ {
+  "word": "forty-five",
+  "start": 45.889,
+  "end": 46.332
+ },
+ {
+  "word": "minutes,",
+  "start": 46.372,
+  "end": 46.734
+ },
+ {
+  "word": "one",
+  "start": 46.774,
+  "end": 46.935
+ },
+ {
+  "word": "driver",
+  "start": 46.975,
+  "end": 47.257
+ },
+ {
+  "word": "stopped,",
+  "start": 47.297,
+  "end": 47.66
+ },
+ {
+  "word": "got",
+  "start": 47.7,
+  "end": 47.861
+ },
+ {
+  "word": "out,",
+  "start": 47.901,
+  "end": 48.102
+ },
+ {
+  "word": "and",
+  "start": 48.142,
+  "end": 48.303
+ },
+ {
+  "word": "followed",
+  "start": 48.343,
+  "end": 48.705
+ },
+ {
+  "word": "her",
+  "start": 48.745,
+  "end": 48.906
+ },
+ {
+  "word": "home.",
+  "start": 48.946,
+  "end": 49.188
+ },
+ {
+  "word": "Inside,",
+  "start": 49.188,
+  "end": 49.564
+ },
+ {
+  "word": "Jo",
+  "start": 49.604,
+  "end": 49.745
+ },
+ {
+  "word": "Ann",
+  "start": 49.785,
+  "end": 49.973
+ },
+ {
+  "word": "whispered",
+  "start": 50.013,
+  "end": 50.483
+ },
+ {
+  "word": "that",
+  "start": 50.523,
+  "end": 50.758
+ },
+ {
+  "word": "she",
+  "start": 50.798,
+  "end": 50.986
+ },
+ {
+  "word": "was",
+  "start": 51.026,
+  "end": 51.214
+ },
+ {
+  "word": "in",
+  "start": 51.254,
+  "end": 51.395
+ },
+ {
+  "word": "distress",
+  "start": 51.435,
+  "end": 51.858
+ },
+ {
+  "word": "too.",
+  "start": 51.898,
+  "end": 52.134
+ },
+ {
+  "word": "He",
+  "start": 52.134,
+  "end": 52.261
+ },
+ {
+  "word": "called",
+  "start": 52.301,
+  "end": 52.599
+ },
+ {
+  "word": "an",
+  "start": 52.639,
+  "end": 52.766
+ },
+ {
+  "word": "ambulance.",
+  "start": 52.806,
+  "end": 53.274
+ },
+ {
+  "word": "Doctors",
+  "start": 53.274,
+  "end": 53.58
+ },
+ {
+  "word": "said",
+  "start": 53.62,
+  "end": 53.811
+ },
+ {
+  "word": "fifteen",
+  "start": 53.851,
+  "end": 54.158
+ },
+ {
+  "word": "more",
+  "start": 54.198,
+  "end": 54.389
+ },
+ {
+  "word": "minutes",
+  "start": 54.429,
+  "end": 54.736
+ },
+ {
+  "word": "might",
+  "start": 54.776,
+  "end": 55.006
+ },
+ {
+  "word": "have",
+  "start": 55.046,
+  "end": 55.237
+ },
+ {
+  "word": "been",
+  "start": 55.277,
+  "end": 55.469
+ },
+ {
+  "word": "too",
+  "start": 55.509,
+  "end": 55.662
+ },
+ {
+  "word": "late.",
+  "start": 55.702,
+  "end": 55.932
+ },
+ {
+  "word": "Jo",
+  "start": 55.932,
+  "end": 56.082
+ },
+ {
+  "word": "Ann",
+  "start": 56.122,
+  "end": 56.323
+ },
+ {
+  "word": "survived",
+  "start": 56.363,
+  "end": 56.814
+ },
+ {
+  "word": "heart",
+  "start": 56.854,
+  "end": 57.156
+ },
+ {
+  "word": "surgery.",
+  "start": 57.196,
+  "end": 57.647
+ },
+ {
+  "word": "Lulu",
+  "start": 57.647,
+  "end": 57.883
+ },
+ {
+  "word": "received",
+  "start": 57.923,
+  "end": 58.347
+ },
+ {
+  "word": "an",
+  "start": 58.387,
+  "end": 58.529
+ },
+ {
+  "word": "ASPCA",
+  "start": 58.569,
+  "end": 58.851
+ },
+ {
+  "word": "hero",
+  "start": 58.891,
+  "end": 59.127
+ },
+ {
+  "word": "award",
+  "start": 59.167,
+  "end": 59.45
+ },
+ {
+  "word": "in",
+  "start": 59.49,
+  "end": 59.631
+ },
+ {
+  "word": "New",
+  "start": 59.671,
+  "end": 59.86
+ },
+ {
+  "word": "York,",
+  "start": 59.9,
+  "end": 60.183
+ },
+ {
+  "word": "and",
+  "start": 60.223,
+  "end": 60.411
+ },
+ {
+  "word": "became",
+  "start": 60.451,
+  "end": 60.781
+ },
+ {
+  "word": "a",
+  "start": 60.821,
+  "end": 60.915
+ },
+ {
+  "word": "television",
+  "start": 60.955,
+  "end": 61.474
+ },
+ {
+  "word": "celebrity.",
+  "start": 61.514,
+  "end": 62.032
+ },
+ {
+  "word": "The",
+  "start": 62.032,
+  "end": 62.22
+ },
+ {
+  "word": "temporary",
+  "start": 62.26,
+  "end": 62.729
+ },
+ {
+  "word": "guest",
+  "start": 62.769,
+  "end": 63.051
+ },
+ {
+  "word": "had",
+  "start": 63.091,
+  "end": 63.278
+ },
+ {
+  "word": "become",
+  "start": 63.318,
+  "end": 63.647
+ },
+ {
+  "word": "family.",
+  "start": 63.687,
+  "end": 64.062
+ },
+ {
+  "word": "Then,",
+  "start": 64.062,
+  "end": 64.314
+ },
+ {
+  "word": "playing",
+  "start": 64.354,
+  "end": 64.69
+ },
+ {
+  "word": "dead,",
+  "start": 64.73,
+  "end": 64.981
+ },
+ {
+  "word": "she",
+  "start": 65.021,
+  "end": 65.189
+ },
+ {
+  "word": "brought",
+  "start": 65.229,
+  "end": 65.565
+ },
+ {
+  "word": "her",
+  "start": 65.605,
+  "end": 65.773
+ },
+ {
+  "word": "owner",
+  "start": 65.813,
+  "end": 66.065
+ },
+ {
+  "word": "back",
+  "start": 66.105,
+  "end": 66.315
+ },
+ {
+  "word": "to",
+  "start": 66.355,
+  "end": 66.481
+ },
+ {
+  "word": "life.",
+  "start": 66.521,
+  "end": 66.772
+ }
+]

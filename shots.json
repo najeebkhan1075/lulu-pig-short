@@ -1,0 +1,86 @@
+{
+ "duration_s": 66.772,
+ "flash": [
+  118,
+  122
+ ],
+ "fps": 30,
+ "note": "1 hook pig plays dead in road, car stopped, 2 setting trailer near Lake Erie, Jack fishing, Bear+Lulu, 3 temporary guest becomes family interior, 4 heart attack collapse respectful, 5 alarm clock window, Bear barks, nobody, 6 luckily/unluckily 150 pounds vs dog door, 7 squeeze dog door, push gate, 8 walk into road lie before traffic play dead, 9 cars swerve, check-return loop, 10 furry traffic cone analogy, 11 driver stops gets out follows home, 12 inside distress, ambulance call, 13 fifteen minutes, survived surgery golden, 14 ASPCA hero award New York celebrity, 15 callback temporary guest family golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 118
+  },
+  {
+   "id": 2,
+   "a": 118,
+   "b": 364
+  },
+  {
+   "id": 3,
+   "a": 364,
+   "b": 515
+  },
+  {
+   "id": 4,
+   "a": 515,
+   "b": 624
+  },
+  {
+   "id": 5,
+   "a": 624,
+   "b": 760
+  },
+  {
+   "id": 6,
+   "a": 760,
+   "b": 911
+  },
+  {
+   "id": 7,
+   "a": 911,
+   "b": 1018
+  },
+  {
+   "id": 8,
+   "a": 1018,
+   "b": 1113
+  },
+  {
+   "id": 9,
+   "a": 1113,
+   "b": 1236
+  },
+  {
+   "id": 10,
+   "a": 1236,
+   "b": 1360
+  },
+  {
+   "id": 11,
+   "a": 1360,
+   "b": 1476
+  },
+  {
+   "id": 12,
+   "a": 1476,
+   "b": 1598
+  },
+  {
+   "id": 13,
+   "a": 1598,
+   "b": 1729
+  },
+  {
+   "id": 14,
+   "a": 1729,
+   "b": 1861
+  },
+  {
+   "id": 15,
+   "a": 1861,
+   "b": 2003
+  }
+ ]
+}

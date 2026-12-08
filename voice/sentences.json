@@ -1,0 +1,175 @@
+{
+ "full_duration": 66.772333,
+ "sentence_sum_raw": 75.602792,
+ "scale": 0.8831993003644628,
+ "sentences": [
+  {
+   "sentence": "A pot-bellied pig played dead in the road, stopped a car, and saved her owner's life.",
+   "start": 0.0,
+   "end": 3.94,
+   "duration": 3.94,
+   "words": 16
+  },
+  {
+   "sentence": "In August nineteen ninety-eight, Jo Ann Altsman was alone in a vacation trailer near Lake Erie.",
+   "start": 3.94,
+   "end": 8.299,
+   "duration": 4.359,
+   "words": 16
+  },
+  {
+   "sentence": "Her husband Jack was out fishing, leaving her with Bear the dog and Lulu the pig.",
+   "start": 8.299,
+   "end": 12.134,
+   "duration": 3.835,
+   "words": 16
+  },
+  {
+   "sentence": "Lulu was only meant to be a temporary guest, babysat for their daughter.",
+   "start": 12.134,
+   "end": 15.237,
+   "duration": 3.103,
+   "words": 13
+  },
+  {
+   "sentence": "She stayed, and became family.",
+   "start": 15.237,
+   "end": 17.162,
+   "duration": 1.925,
+   "words": 5
+  },
+  {
+   "sentence": "Then Jo Ann suffered a heart attack, collapsed, and could not reach help.",
+   "start": 17.162,
+   "end": 20.789,
+   "duration": 3.626,
+   "words": 13
+  },
+  {
+   "sentence": "She threw an alarm clock out of the window.",
+   "start": 20.789,
+   "end": 22.635,
+   "duration": 1.847,
+   "words": 9
+  },
+  {
+   "sentence": "Bear barked and barked.",
+   "start": 22.635,
+   "end": 24.325,
+   "duration": 1.69,
+   "words": 4
+  },
+  {
+   "sentence": "Nobody came.",
+   "start": 24.325,
+   "end": 25.334,
+   "duration": 1.009,
+   "words": 2
+  },
+  {
+   "sentence": "Luckily, Lulu understood something was wrong.",
+   "start": 25.334,
+   "end": 27.599,
+   "duration": 2.265,
+   "words": 6
+  },
+  {
+   "sentence": "Unluckily, she weighed about one hundred and fifty pounds.",
+   "start": 27.599,
+   "end": 30.362,
+   "duration": 2.763,
+   "words": 9
+  },
+  {
+   "sentence": "She squeezed through the little dog door, scraping her belly, and pushed open the gate.",
+   "start": 30.362,
+   "end": 33.936,
+   "duration": 3.574,
+   "words": 15
+  },
+  {
+   "sentence": "Then she walked into the road, lay down before traffic, and played dead.",
+   "start": 33.936,
+   "end": 37.091,
+   "duration": 3.155,
+   "words": 13
+  },
+  {
+   "sentence": "Cars swerved around her.",
+   "start": 37.091,
+   "end": 38.493,
+   "duration": 1.402,
+   "words": 4
+  },
+  {
+   "sentence": "Again and again, she checked on Jo Ann, then returned.",
+   "start": 38.493,
+   "end": 41.203,
+   "duration": 2.71,
+   "words": 10
+  },
+  {
+   "sentence": "It was like a furry traffic cone with a plan, refusing to move until somebody listened.",
+   "start": 41.203,
+   "end": 45.326,
+   "duration": 4.123,
+   "words": 16
+  },
+  {
+   "sentence": "After about forty-five minutes, one driver stopped, got out, and followed her home.",
+   "start": 45.326,
+   "end": 49.188,
+   "duration": 3.862,
+   "words": 13
+  },
+  {
+   "sentence": "Inside, Jo Ann whispered that she was in distress too.",
+   "start": 49.188,
+   "end": 52.134,
+   "duration": 2.946,
+   "words": 10
+  },
+  {
+   "sentence": "He called an ambulance.",
+   "start": 52.134,
+   "end": 53.274,
+   "duration": 1.14,
+   "words": 4
+  },
+  {
+   "sentence": "Doctors said fifteen more minutes might have been too late.",
+   "start": 53.274,
+   "end": 55.932,
+   "duration": 2.658,
+   "words": 10
+  },
+  {
+   "sentence": "Jo Ann survived heart surgery.",
+   "start": 55.932,
+   "end": 57.647,
+   "duration": 1.716,
+   "words": 5
+  },
+  {
+   "sentence": "Lulu received an ASPCA hero award in New York, and became a television celebrity.",
+   "start": 57.647,
+   "end": 62.032,
+   "duration": 4.385,
+   "words": 14
+  },
+  {
+   "sentence": "The temporary guest had become family.",
+   "start": 62.032,
+   "end": 64.062,
+   "duration": 2.03,
+   "words": 6
+  },
+  {
+   "sentence": "Then, playing dead, she brought her owner back to life.",
+   "start": 64.062,
+   "end": 66.772,
+   "duration": 2.71,
+   "words": 10
+  }
+ ]
+}
